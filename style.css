@@ -1,0 +1,346 @@
+/* UMUMIY SOZLAMALAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* NAVIGATSIYA */
+
+header {
+    background: #11182b;
+    border-bottom: 1px solid #26314a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #8b9cff;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #c4cbe0;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #68e0cf;
+}
+
+
+/* BOSH SAHIFA */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 0;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h3 {
+    color: #68e0cf;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #8b9cff;
+}
+
+.hero-text p {
+    color: #a8b3ca;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b9cff;
+    color: #0b1020;
+    padding: 13px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #68e0cf;
+    transform: translateY(-3px);
+}
+
+.hero-card {
+    background: #121a2d;
+    border: 1px solid #26314a;
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    width: 300px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(
+        135deg,
+        #8b9cff,
+        #68e0cf
+    );
+    color: #0b1020;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.hero-card h2 {
+    margin-bottom: 8px;
+}
+
+.hero-card p {
+    color: #a8b3ca;
+}
+
+
+/* UMUMIY BO'LIMLAR */
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #a8b3ca;
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+
+/* MEN HAQIMDA */
+
+.about {
+    background: #11182b;
+}
+
+.about p {
+    color: #a8b3ca;
+    max-width: 800px;
+    font-size: 18px;
+}
+
+
+/* KO'NIKMALAR VA LOYIHALAR */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #121a2d;
+    border: 1px solid #26314a;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #8b9cff;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #a8b3ca;
+}
+
+.tag {
+    display: inline-block;
+    background: #202b47;
+    color: #cbd3ff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 12px 5px 0 0;
+    font-size: 13px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #8b9cff;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    color: #68e0cf;
+}
+
+
+/* BOG'LANISH */
+
+.contact {
+    background: #11182b;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info p {
+    color: #a8b3ca;
+    margin-bottom: 15px;
+}
+
+.contact-info a {
+    color: #171a19;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 15px;
+    background: #0b1020;
+    border: 1px solid #26314a;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #8b9cff;
+}
+
+textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 25px 0;
+    text-align: center;
+    color: #a8b3ca;
+    border-top: 1px solid #26314a;
+}
+
+
+/* TELEFON UCHUN */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+}
